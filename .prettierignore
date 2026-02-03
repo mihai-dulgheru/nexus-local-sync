@@ -1,0 +1,9 @@
+# Ignore artifacts:
+build
+coverage
+
+# Ignore Tauri target directory
+src-tauri/target
+
+# Ignore generated schemas
+src-tauri/gen/schemas
